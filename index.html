@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101525">
+  <title>A little gift for Jojy ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <main>
+    <section class="gate-scene" id="gateScene">
+      <div class="intro-copy">
+        <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+        <h1>There’s a little surprise waiting...</h1>
+        <p>But first, you have to open the right door. ✨</p>
+      </div>
+
+      <div class="gate-wrap" id="gateWrap">
+        <div class="gate-glow"></div>
+        <div class="gate-door door-left">
+          <div class="door-inner"><span class="door-star">✦</span><span class="door-line"></span><span class="door-heart">♡</span></div>
+        </div>
+        <div class="gate-door door-right">
+          <div class="door-inner"><span class="door-star">✦</span><span class="door-line"></span><span class="door-heart">♡</span></div>
+        </div>
+        <div class="lock" id="lock" aria-hidden="true">
+          <div class="lock-shackle"></div>
+          <div class="lock-body"><span>✧</span></div>
+        </div>
+      </div>
+
+      <form class="secret-form" id="secretForm">
+        <label for="secretCode">Your secret code</label>
+        <div class="input-row">
+          <input id="secretCode" type="password" placeholder="Enter the secret code..." autocomplete="off" required>
+          <button type="submit" class="primary-btn">Open the gate <span>↗</span></button>
+        </div>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="gift-scene hidden" id="giftScene">
+      <div class="welcome">
+        <div class="portrait-frame">
+          <img src="girl.jpg" alt="Jojy and Toty">
+        </div>
+        <span class="eyebrow">THIS LITTLE WORLD IS YOURS</span>
+        <h2>For my Jojy <span>♡</span></h2>
+        <p>A little something made just for you...</p>
+      </div>
+
+      <div class="gift-area">
+        <p class="gift-hint" id="giftHint">Tap the gift to open it 🎁</p>
+        <button class="gift-button" id="giftButton" type="button" aria-label="Open the gift">
+          <span class="gift-shadow"></span>
+          <span class="gift-box">
+            <span class="gift-front"></span>
+            <span class="gift-side"></span>
+            <span class="gift-ribbon-vertical"></span>
+            <span class="gift-ribbon-horizontal"></span>
+            <span class="gift-lid">
+              <span class="lid-ribbon"></span>
+              <span class="bow bow-left"></span><span class="bow bow-right"></span>
+              <span class="bow-knot"></span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="memory-scene hidden" id="memoryScene">
+      <article class="letter-card">
+        <div class="letter-decoration">✦ &nbsp; ♡ &nbsp; ✦</div>
+        <span class="eyebrow">A LETTER JUST FOR YOU</span>
+        <h2>Hello, Jojy ♡</h2>
+        <div class="letter-text">
+          <p>Hello, Jojy,</p>
+          <p>Maybe I don't know what to say, but the feeling inside me can't be imagined. I only want to say thank you for being with me for the past two years and for being my best and favorite person.</p>
+          <p>I really love you, and I don't know what to say or do, but I appreciate you and everything you've done for me. So, thank you again.</p>
+          <p>I hope you'll be with me all my life. I would really appreciate that and love it, my awesome girl. 💫</p>
+          <p class="signoff">Toty 💗🫂</p>
+        </div>
+        <div class="letter-decoration bottom-decoration">♡</div>
+      </article>
+      <footer>Made with care, just for you <span>♡</span></footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
